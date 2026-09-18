@@ -29,5 +29,4 @@ I'm Nikita, Data Engineer with roots in Data Analytics Consulting.
 |---|---|
 | 🌐 Blog | [volodarskiy.space/blog](https://volodarskiy.space/blog/) |
 | ✉️ Substack | [nikitavolodarskiy.substack.com](https://nikitavolodarskiy.substack.com/) |
-| 🦋 Bluesky | [@volodarskiy.space](https://bsky.app/profile/volodarskiy.space) |
 | 💼 LinkedIn | [nsvolodarskiy](https://www.linkedin.com/in/nsvolodarskiy/) |
